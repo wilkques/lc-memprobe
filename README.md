@@ -10,13 +10,10 @@
 
 ## ① 建 repo 與 push
 
-到 GitHub 開一個 **private repo**,名字例如 `lc-memprobe`,**不要**勾選自動產生 README / .gitignore(這邊已經有了)。
+這份 repo 已經在本機 `git init` + commit 過一次(Jarvis 做的)。到 GitHub 開一個 **private repo**,名字例如 `lc-memprobe`,**不要**勾選自動產生 README / .gitignore(會跟現有檔案衝突)。
 
 ```bash
 cd C:\works\projects\lc-memprobe
-git init
-git add .
-git commit -m "MemProbe: LiveContainer 記憶體上限驗證"
 git branch -M main
 git remote add origin https://github.com/<你的帳號>/lc-memprobe.git
 git push -u origin main
