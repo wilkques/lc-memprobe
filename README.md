@@ -10,14 +10,15 @@
 
 ## ① 建 repo 與 push
 
-這份 repo 已經在本機 `git init` + commit 過一次(Jarvis 做的)。到 GitHub 開一個 **private repo**,名字例如 `lc-memprobe`,**不要**勾選自動產生 README / .gitignore(會跟現有檔案衝突)。
+這份 repo 已經在本機 `git init` + commit 過一次(Jarvis 做的),預設 branch 是 `master`。到 GitHub 開一個 **private repo**,名字例如 `lc-memprobe`,**不要**勾選自動產生 README / .gitignore(會跟現有檔案衝突)。
 
 ```bash
 cd C:\works\projects\lc-memprobe
-git branch -M main
 git remote add origin https://github.com/<你的帳號>/lc-memprobe.git
-git push -u origin main
+git push -u origin master
 ```
+
+`.github/workflows/build.yml` 的 push 觸發條件已對應設成 `master`。
 
 push 完 GitHub Actions 會自動觸發編譯,也可以到 repo 的 **Actions** 分頁手動按 **Run workflow**。
 
